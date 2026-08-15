@@ -6,7 +6,7 @@ export default defineConfig({
     port: 8080
   },
   plugins: [vue()],
-  base: '',
+  base: '/dist',
   build: {
   	outDir: 'dist'
   }
